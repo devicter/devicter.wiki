@@ -28,3 +28,47 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
 * Open Source Home Automation Framework (from the Mysensors team)
 * Dimensions 58 x 56 х 17 mm
 
+## Layout and schematics
+ 
+## Interfaces
+* ATmega 328P 16 MHz
+ *  D0 - RX (Foca, RPi)
+ *  D1 - TX (Foca, RPi)
+ *  D2 - RF_IRQ
+ *  D3 - INC Button
+ *  D4 - Led4 RED (ERR)
+ *  D5 - Led3 YELLOW (TX)
+ *  D6 - Led2 GREEN (RX)
+ *  D7 - NC
+ *  D8 - MEM_CS (AT25DF512C-SSHN-B)
+ *  D9 - RF_CS
+ *  D10 - RF_CE
+ *  D11 - MOSI
+ *  D12 - MISO
+ *  D13 - SCK
+ *  A0 - NC
+ *  A1 - NC
+ *  A2 - NC
+ *  A3 - ATSHA204A (Crypto)
+ *  A4 - NC
+ *  A5 - NC
+
+* Raspberry Pi 
+ * I2C: RTC (DS3231), Memory (AT24C256)
+ * GPIO2 - SDA
+ * GPIO3 - SCL
+ * GPIO17 - Reset ATmega328
+ * GPIO27 - RES Button
+ * GPIO22 - Buzzer
+ * GPIO14 - D0 ATmega328 (RX)
+ * GPIO15 - D1 ATmega328 (TX)
+ * GPIO18 - Led5 BLUE (UPD)
+
+##  Libraries
+### Necessary library
+
+
+## Questions and Answers
+
+
+
