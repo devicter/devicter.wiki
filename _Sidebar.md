@@ -1,4 +1,5 @@
 ### devDuino Devices 
  * [[Microcontroller series |microcontroller series]]
- * [[Shields series|devDuino Shields series]]
+ * [[RPI Add-on series|RPI Add-on series]]
+ * [[Shields series|Shields series]]
 
