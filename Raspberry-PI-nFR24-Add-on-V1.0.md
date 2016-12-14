@@ -3,8 +3,8 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
 
 <table>
     <tr valign="top">
-        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href="https://github.com/devicter/devicter/wiki/Raspberry-PI-nFR24-Add-on-V1.0"><img width="300" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/raspberry-pi-nfr24-add-on-v1-0.jpg"></a></td>
-        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href="https://github.com/devicter/devicter/wiki/Raspberry-PI-nFR24-Add-on-V1.0"><img width="300" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/raspberry-pi-nfr24-add-on-v1-0.jpg"></a></td>
+        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href=""><img width="500" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/Raspberry_PI_nFR24_Add-on_face.jpg"></a></td>
+        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href=""><img width="500" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/800px-Rpi_nRF24.jpg"></a></td>
 
     </tr>
 </table>
