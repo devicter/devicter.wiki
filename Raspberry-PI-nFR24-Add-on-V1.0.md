@@ -9,6 +9,7 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
     </tr>
 </table>
 
+***
 
 ## Features 
 
@@ -28,6 +29,8 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
 * Open Source Home Automation Framework (from the Mysensors team)
 * Dimensions 58 x 56 х 17 mm
 
+***
+
 ## Layout and schematics
 
 <table border="0" cellpadding="1" cellspacing="1" style="width:500px;">
@@ -42,10 +45,8 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
 
 	</tbody>
 </table>
- 
 
-
-
+***
 ## Interfaces
 * ATmega 328P 16 MHz
  *  D0 - RX (Foca, RPi)
@@ -80,10 +81,11 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
  * GPIO15 - D1 ATmega328 (TX)
  * GPIO18 - Led5 BLUE (UPD)
 
+***
 ##  Libraries
 ### Necessary library
 
-
+***
 ## Questions and Answers
 
 
