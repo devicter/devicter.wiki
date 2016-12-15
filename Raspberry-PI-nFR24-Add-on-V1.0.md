@@ -3,8 +3,8 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
 
 <table>
     <tr valign="top">
-        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href=""><img width="500" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/Raspberry_PI_nFR24_Add-on_face.jpg"></a></td>
-        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href=""><img width="500" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/800px-Rpi_nRF24.jpg"></a></td>
+        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/Raspberry_PI_nFR24_Add-on_face.jpg" target="_blank"><img width="500" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/Raspberry_PI_nFR24_Add-on_face.jpg"></a></td>
+        <td width="25%">Raspberry PI nFR24 Add on V1.0<br><a href="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/800px-Rpi_nRF24.jpg"target="_blank"><img width="500" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/800px-Rpi_nRF24.jpg"></a></td>
 
     </tr>
 </table>
@@ -29,7 +29,23 @@ Raspberry PI nRF24 Add-on for Raspberry PI platform. Integrated on-chip transcei
 * Dimensions 58 x 56 х 17 mm
 
 ## Layout and schematics
+
+<table border="0" cellpadding="1" cellspacing="1" style="width:500px;">
+	<tbody>
+		<tr>
+			<td><a href="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/800px-Rpi_nRF24_bottom.png " target="_blank"><img alt="" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/800px-Rpi_nRF24_bottom.png" style="width: 500px; height: 333px;" /></td>
+			<td><a href="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/800px-Rpi_nRF24_top.png " target="_blank"><img alt="" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/800px-Rpi_nRF24_top.png" style="width: 500px; height: 333px;" />​</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="text-align: center;">​<a href="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/760px-Rpi_nRF24_sch.png " target="_blank"><img alt="" src="https://github.com/devicter/devicter/blob/master/Images/RPI_addons/RPI%20Add-on%20V1.x/760px-Rpi_nRF24_sch.png" style="opacity: 0.9; text-align: start; width: 250px; height: 150px;" /></td>
+		</tr>
+
+	</tbody>
+</table>
  
+
+
+
 ## Interfaces
 * ATmega 328P 16 MHz
  *  D0 - RX (Foca, RPi)
